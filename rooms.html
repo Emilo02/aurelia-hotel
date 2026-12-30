@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rooms & Suites — AURELIA Boutique Hotel</title>
+
+    <meta
+        name="description"
+        content="Explore the rooms and suites at AURELIA Boutique Hotel. Discover thoughtfully designed spaces inspired by Mediterranean living."
+    >
+
+    <meta name="theme-color" content="#F5F1EA">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rooms & Suites — AURELIA">
+    <meta
+        property="og:description"
+        content="Discover your private Mediterranean retreat at AURELIA Boutique Hotel."
+    >
+    <meta property="og:image" content="images/room-suite.webp">
+
+    <link rel="icon" type="image/webp" href="images/favicon.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/rooms.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/rooms.js" defer></script>
+</head>
+
+
+<body>
+
+    <!-- Skip Link -->
+    <a class="skip-link" href="#main-content">
+        Skip to content
+    </a>
+
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>
+            A PRIVATE MEDITERRANEAN ESCAPE — DISCOVER AURELIA
+        </p>
+    </div>
+
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="nav-logo" aria-label="AURELIA home">
+                AURELIA
+                <span class="nav-logo-subtitle">BOUTIQUE HOTEL</span>
+            </a>
+
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="site-navigation"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <nav class="site-navigation" id="site-navigation">
+
+                <a href="index.html" class="nav-link">
+                    HOME
+                </a>
+
+                <a href="index.html#experience" class="nav-link">
+                    EXPERIENCE
+                </a>
+
+                <a href="rooms.html" class="nav-link active" aria-current="page">
+                    ROOMS & SUITES
+                </a>
+
+                <a href="index.html#dining" class="nav-link">
+                    DINING
+                </a>
+
+                <a href="index.html#contact" class="nav-link">
+                    CONTACT
+                </a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="booking.html" class="nav-booking-button">
+                    BOOK YOUR STAY
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <main id="main-content">
+
+
+        <!-- Rooms Hero -->
+        <section class="rooms-page-hero">
+
+            <div class="rooms-page-hero-image">
+
+                <img
+                    src="images/room-suite.webp"
+                    alt="Elegant Mediterranean hotel suite with warm natural interiors"
+                    fetchpriority="high"
+                    decoding="async"
+                >
+
+            </div>
+
+            <div class="rooms-page-hero-overlay"></div>
+
+
+            <div class="rooms-page-hero-content">
+
+                <p class="section-eyebrow">
+                    YOUR PRIVATE MEDITERRANEAN RETREAT
+                </p>
+
+                <h1>
+                    Rooms & <em>Suites.</em>
+                </h1>
+
+                <p>
+                    Thoughtfully designed spaces where natural beauty,
+                    understated elegance and effortless comfort come together.
+                </p>
+
+            </div>
+
+
+            <div class="rooms-page-hero-bottom">
+
+                <span>
+                    AURELIA — ACCOMMODATION
+                </span>
+
+                <span>
+                    DISCOVER YOUR SPACE ↓
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Introduction -->
+        <section class="rooms-intro-section">
+
+            <div class="rooms-intro-content">
+
+                <p class="section-eyebrow">
+                    THE ART OF STAYING
+                </p>
+
+                <h2>
+                    A space that feels
+                    <em>like yours.</em>
+                </h2>
+
+                <p>
+                    Each room at AURELIA has been thoughtfully created
+                    to offer a sense of calm, privacy and connection
+                    with the Mediterranean surroundings.
+                </p>
+
+            </div>
+
+            <div class="rooms-intro-note">
+
+                <span>03</span>
+
+                <p>
+                    DISTINCT SPACES.
+                    ONE AURELIA EXPERIENCE.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Availability Summary -->
+        <section class="rooms-search-summary" id="rooms-search-summary">
+
+            <div class="rooms-search-info">
+
+                <div>
+                    <p class="section-eyebrow">
+                        PLANNING YOUR STAY
+                    </p>
+
+                    <h2>
+                        Your <em>reservation.</em>
+                    </h2>
+                </div>
+
+                <p
+                    class="rooms-search-message"
+                    id="rooms-search-message"
+                    aria-live="polite"
+                >
+                    Explore our accommodation and find your perfect space.
+                </p>
+
+            </div>
+
+
+            <div class="rooms-search-details">
+
+                <div class="rooms-search-detail">
+
+                    <span>CHECK IN</span>
+
+                    <strong id="rooms-checkin">
+                        — 
+                    </strong>
+
+                </div>
+
+
+                <div class="rooms-search-detail">
+
+                    <span>CHECK OUT</span>
+
+                    <strong id="rooms-checkout">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="rooms-search-detail">
+
+                    <span>GUESTS</span>
+
+                    <strong id="rooms-guests">
+                        2 Guests
+                    </strong>
+
+                </div>
+
+
+                <a
+                    href="index.html#availability"
+                    class="rooms-change-dates"
+                >
+                    CHANGE DATES
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Room Catalogue -->
+        <section class="rooms-catalogue-section" id="room-catalogue">
+
+            <div class="rooms-catalogue-header">
+
+                <div>
+
+                    <p class="section-eyebrow">
+                        FIND YOUR PERFECT SPACE
+                    </p>
+
+                    <h2>
+                        The <em>Collection.</em>
+                    </h2>
+
+                </div>
+
+
+                <p class="rooms-catalogue-description">
+                    From intimate retreats to generous private spaces,
+                    discover the accommodation that suits your stay.
+                </p>
+
+            </div>
+
+
+
+            <!-- Filters -->
+            <div class="rooms-filter-bar">
+
+                <div class="rooms-filter-group">
+
+                    <label for="room-type-filter">
+                        CATEGORY
+                    </label>
+
+                    <select id="room-type-filter">
+
+                        <option value="all">
+                            All accommodation
+                        </option>
+
+                        <option value="room">
+                            Rooms
+                        </option>
+
+                        <option value="suite">
+                            Suites
+                        </option>
+
+                        <option value="villa">
+                            Private villas
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="rooms-filter-group">
+
+                    <label for="room-sort">
+                        SORT BY
+                    </label>
+
+                    <select id="room-sort">
+
+                        <option value="featured">
+                            Featured
+                        </option>
+
+                        <option value="size-asc">
+                            Smallest first
+                        </option>
+
+                        <option value="size-desc">
+                            Largest first
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="rooms-results-count">
+
+                    <span id="rooms-results-count">
+                        03 SPACES
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Room Cards -->
+            <div class="rooms-listing-grid" id="rooms-listing-grid">
+
+
+                <!-- Deluxe Room -->
+                <article
+                    class="listing-room-card"
+                    data-room-id="deluxe-room"
+                    data-category="room"
+                    data-capacity="2"
+                    data-size="32"
+                >
+
+                    <a
+                        href="room.html?id=deluxe-room"
+                        class="listing-room-image-link"
+                        aria-label="Discover Deluxe Room"
+                    >
+
+                        <div class="listing-room-image">
+
+                            <img
+                                src="images/room-deluxe.webp"
+                                alt="AURELIA Deluxe Room with natural textures and elegant neutral interiors"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <span class="listing-room-number">
+                                01
+                            </span>
+
+                            <span class="listing-room-arrow" aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+                    <div class="listing-room-content">
+
+                        <div class="listing-room-topline">
+
+                            <span>
+                                COMFORT & ELEGANCE
+                            </span>
+
+                            <span>
+                                32 M²
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            Deluxe Room
+                        </h3>
+
+
+                        <p class="listing-room-description">
+                            A beautifully balanced space for quiet mornings
+                            and restful evenings. Natural materials,
+                            thoughtful details and an atmosphere of calm.
+                        </p>
+
+
+                        <div class="listing-room-features">
+
+                            <span>
+                                2 GUESTS
+                            </span>
+
+                            <span>
+                                KING BED
+                            </span>
+
+                            <span>
+                                PRIVATE BATHROOM
+                            </span>
+
+                        </div>
+
+
+                        <div class="listing-room-bottom">
+
+                            <span class="listing-room-category">
+                                INTIMATE RETREAT
+                            </span>
+
+                            <a
+                                href="room.html?id=deluxe-room"
+                                class="text-link"
+                            >
+                                DISCOVER ROOM
+                                <span aria-hidden="true">↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Sea View Suite -->
+                <article
+                    class="listing-room-card"
+                    data-room-id="sea-view-suite"
+                    data-category="suite"
+                    data-capacity="3"
+                    data-size="48"
+                >
+
+                    <a
+                        href="room.html?id=sea-view-suite"
+                        class="listing-room-image-link"
+                        aria-label="Discover Sea View Suite"
+                    >
+
+                        <div class="listing-room-image">
+
+                            <img
+                                src="images/room-suite.webp"
+                                alt="AURELIA Sea View Suite with an elegant bedroom and Mediterranean views"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <span class="listing-room-number">
+                                02
+                            </span>
+
+                            <span class="listing-room-badge">
+                                GUEST FAVOURITE
+                            </span>
+
+                            <span class="listing-room-arrow" aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+                    <div class="listing-room-content">
+
+                        <div class="listing-room-topline">
+
+                            <span>
+                                SPACE & SERENITY
+                            </span>
+
+                            <span>
+                                48 M²
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            Sea View Suite
+                        </h3>
+
+
+                        <p class="listing-room-description">
+                            Open views, generous proportions and
+                            an atmosphere of effortless sophistication.
+                            Created for those who appreciate a little more space.
+                        </p>
+
+
+                        <div class="listing-room-features">
+
+                            <span>
+                                3 GUESTS
+                            </span>
+
+                            <span>
+                                KING BED
+                            </span>
+
+                            <span>
+                                SEA VIEW
+                            </span>
+
+                        </div>
+
+
+                        <div class="listing-room-bottom">
+
+                            <span class="listing-room-category">
+                                SIGNATURE EXPERIENCE
+                            </span>
+
+                            <a
+                                href="room.html?id=sea-view-suite"
+                                class="text-link"
+                            >
+                                DISCOVER SUITE
+                                <span aria-hidden="true">↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Private Villa -->
+                <article
+                    class="listing-room-card"
+                    data-room-id="private-villa"
+                    data-category="villa"
+                    data-capacity="4"
+                    data-size="76"
+                >
+
+                    <a
+                        href="room.html?id=private-villa"
+                        class="listing-room-image-link"
+                        aria-label="Discover Private Villa"
+                    >
+
+                        <div class="listing-room-image">
+
+                            <img
+                                src="images/room-villa.webp"
+                                alt="AURELIA Private Villa with spacious interiors and a private outdoor terrace"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <span class="listing-room-number">
+                                03
+                            </span>
+
+                            <span class="listing-room-arrow" aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+                    <div class="listing-room-content">
+
+                        <div class="listing-room-topline">
+
+                            <span>
+                                PRIVACY & INDULGENCE
+                            </span>
+
+                            <span>
+                                76 M²
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            Private Villa
+                        </h3>
+
+
+                        <p class="listing-room-description">
+                            A secluded retreat with generous living spaces,
+                            a private terrace and room to truly unwind.
+                            An experience defined by privacy and freedom.
+                        </p>
+
+
+                        <div class="listing-room-features">
+
+                            <span>
+                                4 GUESTS
+                            </span>
+
+                            <span>
+                                KING BED
+                            </span>
+
+                            <span>
+                                PRIVATE TERRACE
+                            </span>
+
+                        </div>
+
+
+                        <div class="listing-room-bottom">
+
+                            <span class="listing-room-category">
+                                PRIVATE ESCAPE
+                            </span>
+
+                            <a
+                                href="room.html?id=private-villa"
+                                class="text-link"
+                            >
+                                DISCOVER VILLA
+                                <span aria-hidden="true">↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+
+            <!-- Empty State -->
+            <div class="rooms-empty-state" id="rooms-empty-state" hidden>
+
+                <p class="section-eyebrow">
+                    NO MATCHES FOUND
+                </p>
+
+                <h3>
+                    A different kind of <em>escape?</em>
+                </h3>
+
+                <p>
+                    No accommodation matches your selected category.
+                    Try exploring our full collection.
+                </p>
+
+                <button
+                    type="button"
+                    class="button button-outline"
+                    id="reset-room-filters"
+                >
+                    VIEW ALL ACCOMMODATION
+                    <span aria-hidden="true">↗</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Room Experience -->
+        <section class="rooms-experience-section">
+
+            <div class="rooms-experience-image">
+
+                <img
+                    src="images/about-hotel.webp"
+                    alt="Beautiful Mediterranean hotel interior with timeless natural materials"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+            </div>
+
+
+            <div class="rooms-experience-content">
+
+                <p class="section-eyebrow">
+                    DETAILS MAKE THE DIFFERENCE
+                </p>
+
+                <h2>
+                    Designed for
+                    <em>your comfort.</em>
+                </h2>
+
+                <p>
+                    Every space reflects our philosophy of thoughtful
+                    hospitality. Natural textures, carefully selected
+                    materials and considered details create an environment
+                    that feels effortlessly welcoming.
+                </p>
+
+
+                <div class="rooms-experience-list">
+
+                    <div>
+                        <span>01</span>
+                        <p>Thoughtful interior design</p>
+                    </div>
+
+                    <div>
+                        <span>02</span>
+                        <p>Premium bedding and linens</p>
+                    </div>
+
+                    <div>
+                        <span>03</span>
+                        <p>Contemporary bathroom amenities</p>
+                    </div>
+
+                    <div>
+                        <span>04</span>
+                        <p>Personalised hospitality</p>
+                    </div>
+
+                </div>
+
+
+                <a href="index.html#experience" class="text-link">
+                    EXPLORE THE EXPERIENCE
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Booking CTA -->
+        <section class="rooms-cta-section">
+
+            <div class="rooms-cta-content">
+
+                <p class="section-eyebrow">
+                    YOUR MEDITERRANEAN ESCAPE
+                </p>
+
+                <h2>
+                    Find the space
+                    <em>that feels right.</em>
+                </h2>
+
+                <p>
+                    Your stay at AURELIA begins with a single choice.
+                    Let us make it a beautiful one.
+                </p>
+
+                <a href="booking.html" class="button button-primary">
+                    PLAN YOUR STAY
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-grid">
+
+
+                <!-- Brand -->
+                <div class="footer-brand">
+
+                    <a href="index.html" class="footer-logo">
+                        AURELIA
+                    </a>
+
+                    <p class="footer-brand-description">
+                        A contemporary Mediterranean retreat
+                        inspired by timeless beauty, thoughtful design
+                        and the art of slow living.
+                    </p>
+
+                    <span class="footer-brand-note">
+                        BOUTIQUE HOTEL
+                    </span>
+
+                </div>
+
+
+
+                <!-- Explore -->
+                <div class="footer-column">
+
+                    <h3>
+                        EXPLORE
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html#experience">
+                                The Experience
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="rooms.html">
+                                Rooms & Suites
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html#dining">
+                                Dining
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="booking.html">
+                                Reservations
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <!-- Information -->
+                <div class="footer-column">
+
+                    <h3>
+                        INFORMATION
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html#hotel">
+                                About AURELIA
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html#contact">
+                                Contact
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="booking.html">
+                                Book Your Stay
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="rooms.html">
+                                Accommodation
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <!-- Social -->
+                <div class="footer-column">
+
+                    <h3>
+                        FOLLOW OUR JOURNEY
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            <a
+                                href="https://www.instagram.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Instagram ↗
+                            </a>
+                        </li>
+
+                        <li>
+                            <a
+                                href="https://www.pinterest.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Pinterest ↗
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="current-year">2026</span> AURELIA BOUTIQUE HOTEL.
+                ALL RIGHTS RESERVED.
+            </p>
+
+            <div class="footer-bottom-links">
+
+                <a href="#main-content">
+                    BACK TO TOP ↑
+                </a>
+
+                <span>
+                    DESIGNED WITH INTENTION.
+                </span>
+
+            </div>
+
+        </div>
+
+
+    </footer>
+
+
+</body>
+
+</html>

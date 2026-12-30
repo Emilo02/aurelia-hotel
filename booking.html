@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservations — AURELIA Boutique Hotel</title>
+
+    <meta
+        name="description"
+        content="Plan your Mediterranean escape at AURELIA Boutique Hotel. Select your room, choose your dates and prepare for a thoughtful stay."
+    >
+
+    <meta name="theme-color" content="#F5F1EA">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Reservations — AURELIA">
+    <meta
+        property="og:description"
+        content="Your Mediterranean escape begins with a reservation at AURELIA Boutique Hotel."
+    >
+    <meta property="og:image" content="images/hero-hotel.webp">
+
+    <link rel="icon" type="image/webp" href="images/favicon.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/booking.js" defer></script>
+</head>
+
+
+<body>
+
+    <!-- Skip Link -->
+    <a class="skip-link" href="#main-content">
+        Skip to content
+    </a>
+
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>
+            A PRIVATE MEDITERRANEAN ESCAPE — DISCOVER AURELIA
+        </p>
+    </div>
+
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="nav-logo" aria-label="AURELIA home">
+                AURELIA
+                <span class="nav-logo-subtitle">BOUTIQUE HOTEL</span>
+            </a>
+
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="site-navigation"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <nav class="site-navigation" id="site-navigation">
+
+                <a href="index.html" class="nav-link">
+                    HOME
+                </a>
+
+                <a href="index.html#experience" class="nav-link">
+                    EXPERIENCE
+                </a>
+
+                <a href="rooms.html" class="nav-link">
+                    ROOMS & SUITES
+                </a>
+
+                <a href="index.html#dining" class="nav-link">
+                    DINING
+                </a>
+
+                <a href="index.html#contact" class="nav-link">
+                    CONTACT
+                </a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="rooms.html" class="nav-booking-button">
+                    EXPLORE ROOMS
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <main id="main-content">
+
+
+        <!-- Booking Hero -->
+        <section class="booking-hero">
+
+            <div class="booking-hero-content">
+
+                <p class="section-eyebrow">
+                    YOUR MEDITERRANEAN ESCAPE
+                </p>
+
+                <h1>
+                    Begin your
+                    <em>stay.</em>
+                </h1>
+
+                <p>
+                    A few thoughtful details are all it takes
+                    to begin planning your time at AURELIA.
+                </p>
+
+            </div>
+
+
+            <div class="booking-hero-bottom">
+
+                <span>
+                    AURELIA — RESERVATIONS
+                </span>
+
+                <span>
+                    YOUR STAY STARTS HERE ↓
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Booking Progress -->
+        <section class="booking-progress-section">
+
+            <div class="booking-progress">
+
+                <div class="booking-progress-step active">
+
+                    <span class="booking-progress-number">
+                        01
+                    </span>
+
+                    <div>
+                        <strong>YOUR STAY</strong>
+                        <span>Accommodation & dates</span>
+                    </div>
+
+                </div>
+
+
+                <div class="booking-progress-line"></div>
+
+
+                <div class="booking-progress-step">
+
+                    <span class="booking-progress-number">
+                        02
+                    </span>
+
+                    <div>
+                        <strong>YOUR DETAILS</strong>
+                        <span>Guest information</span>
+                    </div>
+
+                </div>
+
+
+                <div class="booking-progress-line"></div>
+
+
+                <div class="booking-progress-step">
+
+                    <span class="booking-progress-number">
+                        03
+                    </span>
+
+                    <div>
+                        <strong>CONFIRMATION</strong>
+                        <span>Reservation summary</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Booking Main -->
+        <section class="booking-main-section" id="booking-main">
+
+            <div class="booking-main-grid">
+
+
+                <!-- Booking Form -->
+                <div class="booking-form-wrapper">
+
+                    <div class="booking-form-heading">
+
+                        <p class="section-eyebrow">
+                            LET'S PLAN YOUR STAY
+                        </p>
+
+                        <h2>
+                            Your reservation
+                            <em>details.</em>
+                        </h2>
+
+                        <p>
+                            Tell us a little about your planned stay.
+                            We'll take care of the details.
+                        </p>
+
+                    </div>
+
+
+                    <form
+                        id="booking-form"
+                        class="booking-form"
+                        method="post"
+                        action="#"
+                        novalidate
+                    >
+
+
+                        <!-- Accommodation -->
+                        <div class="booking-form-section">
+
+                            <div class="booking-form-section-heading">
+
+                                <span>01</span>
+
+                                <h3>
+                                    Accommodation
+                                </h3>
+
+                            </div>
+
+
+                            <div class="booking-field-group">
+
+                                <label for="booking-room">
+                                    SELECT YOUR ROOM
+                                    <span>*</span>
+                                </label>
+
+                                <select
+                                    id="booking-room"
+                                    name="room"
+                                    required
+                                >
+
+                                    <option value="deluxe-room">
+                                        Deluxe Room
+                                    </option>
+
+                                    <option value="sea-view-suite">
+                                        Sea View Suite
+                                    </option>
+
+                                    <option value="private-villa">
+                                        Private Villa
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="booking-stay-fields">
+
+                                <div class="booking-field-group">
+
+                                    <label for="booking-checkin">
+                                        CHECK IN
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        id="booking-checkin"
+                                        name="checkin"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="booking-field-group">
+
+                                    <label for="booking-checkout">
+                                        CHECK OUT
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        id="booking-checkout"
+                                        name="checkout"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="booking-field-group booking-guests-field">
+
+                                <label for="booking-guests">
+                                    NUMBER OF GUESTS
+                                    <span>*</span>
+                                </label>
+
+                                <select
+                                    id="booking-guests"
+                                    name="guests"
+                                    required
+                                >
+
+                                    <option value="1">
+                                        1 Guest
+                                    </option>
+
+                                    <option value="2" selected>
+                                        2 Guests
+                                    </option>
+
+                                    <option value="3">
+                                        3 Guests
+                                    </option>
+
+                                    <option value="4">
+                                        4 Guests
+                                    </option>
+
+                                    <option value="5">
+                                        5 Guests
+                                    </option>
+
+                                    <option value="6">
+                                        6 Guests
+                                    </option>
+
+                                </select>
+
+                                <p class="booking-field-note" id="booking-capacity-note">
+                                    Maximum occupancy depends on your selected room.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Guest Information -->
+                        <div class="booking-form-section">
+
+                            <div class="booking-form-section-heading">
+
+                                <span>02</span>
+
+                                <h3>
+                                    Guest information
+                                </h3>
+
+                            </div>
+
+
+                            <div class="booking-name-fields">
+
+                                <div class="booking-field-group">
+
+                                    <label for="booking-first-name">
+                                        FIRST NAME
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="booking-first-name"
+                                        name="firstName"
+                                        placeholder="Your first name"
+                                        autocomplete="given-name"
+                                        maxlength="60"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="booking-field-group">
+
+                                    <label for="booking-last-name">
+                                        LAST NAME
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="booking-last-name"
+                                        name="lastName"
+                                        placeholder="Your last name"
+                                        autocomplete="family-name"
+                                        maxlength="60"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="booking-field-group">
+
+                                <label for="booking-email">
+                                    EMAIL ADDRESS
+                                    <span>*</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="booking-email"
+                                    name="email"
+                                    placeholder="your@email.com"
+                                    autocomplete="email"
+                                    maxlength="254"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="booking-contact-fields">
+
+                                <div class="booking-field-group">
+
+                                    <label for="booking-phone">
+                                        PHONE NUMBER
+                                    </label>
+
+                                    <input
+                                        type="tel"
+                                        id="booking-phone"
+                                        name="phone"
+                                        placeholder="+00 000 000 000"
+                                        autocomplete="tel"
+                                        maxlength="25"
+                                    >
+
+                                </div>
+
+
+                                <div class="booking-field-group">
+
+                                    <label for="booking-country">
+                                        COUNTRY
+                                    </label>
+
+                                    <select
+                                        id="booking-country"
+                                        name="country"
+                                        autocomplete="country-name"
+                                    >
+
+                                        <option value="">
+                                            Select country
+                                        </option>
+
+                                        <option value="United States">
+                                            United States
+                                        </option>
+
+                                        <option value="United Kingdom">
+                                            United Kingdom
+                                        </option>
+
+                                        <option value="Germany">
+                                            Germany
+                                        </option>
+
+                                        <option value="France">
+                                            France
+                                        </option>
+
+                                        <option value="Italy">
+                                            Italy
+                                        </option>
+
+                                        <option value="Spain">
+                                            Spain
+                                        </option>
+
+                                        <option value="Poland">
+                                            Poland
+                                        </option>
+
+                                        <option value="Netherlands">
+                                            Netherlands
+                                        </option>
+
+                                        <option value="Switzerland">
+                                            Switzerland
+                                        </option>
+
+                                        <option value="Sweden">
+                                            Sweden
+                                        </option>
+
+                                        <option value="Other">
+                                            Other
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Additional Requests -->
+                        <div class="booking-form-section">
+
+                            <div class="booking-form-section-heading">
+
+                                <span>03</span>
+
+                                <h3>
+                                    Additional requests
+                                </h3>
+
+                            </div>
+
+
+                            <div class="booking-field-group">
+
+                                <label for="booking-requests">
+                                    SPECIAL REQUESTS
+                                </label>
+
+                                <textarea
+                                    id="booking-requests"
+                                    name="requests"
+                                    rows="5"
+                                    maxlength="1000"
+                                    placeholder="Tell us about any preferences or special requests you may have..."
+                                ></textarea>
+
+                                <p class="booking-field-note">
+                                    Optional. We'll keep your preferences in mind.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Terms -->
+                        <div class="booking-terms-section">
+
+                            <label class="booking-checkbox-label">
+
+                                <input
+                                    type="checkbox"
+                                    id="booking-terms"
+                                    name="terms"
+                                    value="accepted"
+                                    required
+                                >
+
+                                <span class="booking-checkbox-custom"></span>
+
+                                <span class="booking-checkbox-text">
+                                    I have read and agree to the reservation
+                                    terms and conditions.
+                                    <span>*</span>
+                                </span>
+
+                            </label>
+
+
+                            <p class="booking-field-note">
+                                This is a demonstration reservation form.
+                                No real booking or payment will be processed.
+                            </p>
+
+                        </div>
+
+
+
+                        <!-- Form Feedback -->
+                        <div
+                            class="booking-form-message"
+                            id="booking-form-message"
+                            role="status"
+                            aria-live="polite"
+                        ></div>
+
+
+
+                        <!-- Submit -->
+                        <button
+                            type="submit"
+                            class="button button-primary booking-submit-button"
+                            id="booking-submit"
+                        >
+                            COMPLETE DEMO RESERVATION
+                            <span aria-hidden="true">↗</span>
+                        </button>
+
+
+                        <p class="booking-form-disclaimer">
+                            Your information is used only to demonstrate
+                            the booking experience on this website.
+                            It is not transmitted to a real hotel.
+                        </p>
+
+
+                    </form>
+
+                </div>
+
+
+
+                <!-- Booking Summary -->
+                <aside class="booking-summary-wrapper">
+
+                    <div class="booking-summary">
+
+                        <div class="booking-summary-heading">
+
+                            <p class="section-eyebrow">
+                                YOUR AURELIA EXPERIENCE
+                            </p>
+
+                            <h2>
+                                Stay <em>summary.</em>
+                            </h2>
+
+                        </div>
+
+
+
+                        <!-- Room Image -->
+                        <div class="booking-summary-image">
+
+                            <img
+                                src="images/room-deluxe.webp"
+                                alt="Selected AURELIA accommodation"
+                                id="booking-summary-image"
+                            >
+
+                            <span class="booking-summary-image-label">
+                                YOUR SELECTED SPACE
+                            </span>
+
+                        </div>
+
+
+
+                        <!-- Room Information -->
+                        <div class="booking-summary-room">
+
+                            <p class="booking-summary-category" id="booking-summary-category">
+                                COMFORT & ELEGANCE
+                            </p>
+
+                            <h3 id="booking-summary-room">
+                                Deluxe Room
+                            </h3>
+
+                            <span id="booking-summary-size">
+                                32 M²
+                            </span>
+
+                        </div>
+
+
+
+                        <!-- Stay Details -->
+                        <div class="booking-summary-details">
+
+                            <div class="booking-summary-item">
+
+                                <span>
+                                    CHECK IN
+                                </span>
+
+                                <strong id="booking-summary-checkin">
+                                    Select date
+                                </strong>
+
+                            </div>
+
+
+                            <div class="booking-summary-item">
+
+                                <span>
+                                    CHECK OUT
+                                </span>
+
+                                <strong id="booking-summary-checkout">
+                                    Select date
+                                </strong>
+
+                            </div>
+
+
+                            <div class="booking-summary-item">
+
+                                <span>
+                                    GUESTS
+                                </span>
+
+                                <strong id="booking-summary-guests">
+                                    2 Guests
+                                </strong>
+
+                            </div>
+
+
+                            <div class="booking-summary-item">
+
+                                <span>
+                                    LENGTH OF STAY
+                                </span>
+
+                                <strong id="booking-summary-nights">
+                                    Not selected
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Summary Note -->
+                        <div class="booking-summary-note">
+
+                            <span aria-hidden="true">✦</span>
+
+                            <p>
+                                A thoughtful stay, designed around
+                                your comfort and preferences.
+                            </p>
+
+                        </div>
+
+
+
+                        <!-- Summary Footer -->
+                        <div class="booking-summary-footer">
+
+                            <p>
+                                AURELIA BOUTIQUE HOTEL
+                            </p>
+
+                            <span>
+                                MEDITERRANEAN COLLECTION
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Help Card -->
+                    <div class="booking-help-card">
+
+                        <p class="section-eyebrow">
+                            NEED ASSISTANCE?
+                        </p>
+
+                        <h3>
+                            We're here to help.
+                        </h3>
+
+                        <p>
+                            Have a question about your stay?
+                            Explore our website or return to the
+                            accommodation collection.
+                        </p>
+
+                        <a href="rooms.html" class="text-link">
+                            EXPLORE ROOMS
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Booking Success -->
+        <section
+            class="booking-success-section"
+            id="booking-success"
+            hidden
+        >
+
+            <div class="booking-success-content">
+
+                <div class="booking-success-icon" aria-hidden="true">
+                    ✓
+                </div>
+
+                <p class="section-eyebrow">
+                    THANK YOU FOR CHOOSING AURELIA
+                </p>
+
+                <h2>
+                    Your escape
+                    <em>awaits.</em>
+                </h2>
+
+                <p
+                    class="booking-success-message"
+                    id="booking-success-message"
+                >
+                    Your demonstration reservation has been completed.
+                </p>
+
+
+                <div class="booking-success-reference">
+
+                    <span>
+                        DEMONSTRATION REFERENCE
+                    </span>
+
+                    <strong id="booking-reference">
+                        AUR-DEMO-000000
+                    </strong>
+
+                </div>
+
+
+                <p class="booking-success-note">
+                    This is a portfolio demonstration.
+                    No real reservation has been created and
+                    no payment has been processed.
+                </p>
+
+
+                <div class="booking-success-actions">
+
+                    <a href="index.html" class="button button-primary">
+                        RETURN HOME
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="rooms.html" class="text-link">
+                        EXPLORE MORE ROOMS
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-grid">
+
+
+                <!-- Brand -->
+                <div class="footer-brand">
+
+                    <a href="index.html" class="footer-logo">
+                        AURELIA
+                    </a>
+
+                    <p class="footer-brand-description">
+                        A contemporary Mediterranean retreat
+                        inspired by timeless beauty, thoughtful design
+                        and the art of slow living.
+                    </p>
+
+                    <span class="footer-brand-note">
+                        BOUTIQUE HOTEL
+                    </span>
+
+                </div>
+
+
+
+                <!-- Explore -->
+                <div class="footer-column">
+
+                    <h3>EXPLORE</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html#experience">
+                                The Experience
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="rooms.html">
+                                Rooms & Suites
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html#dining">
+                                Dining
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="booking.html">
+                                Reservations
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <!-- Information -->
+                <div class="footer-column">
+
+                    <h3>INFORMATION</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html#hotel">
+                                About AURELIA
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html#contact">
+                                Contact
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="booking.html">
+                                Book Your Stay
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="rooms.html">
+                                Accommodation
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <!-- Social -->
+                <div class="footer-column">
+
+                    <h3>FOLLOW OUR JOURNEY</h3>
+
+                    <ul>
+
+                        <li>
+                            <a
+                                href="https://www.instagram.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Instagram ↗
+                            </a>
+                        </li>
+
+                        <li>
+                            <a
+                                href="https://www.pinterest.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Pinterest ↗
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="current-year">2026</span> AURELIA BOUTIQUE HOTEL.
+                ALL RIGHTS RESERVED.
+            </p>
+
+            <div class="footer-bottom-links">
+
+                <a href="#main-content">
+                    BACK TO TOP ↑
+                </a>
+
+                <span>
+                    DESIGNED WITH INTENTION.
+                </span>
+
+            </div>
+
+        </div>
+
+
+    </footer>
+
+
+</body>
+
+</html>
